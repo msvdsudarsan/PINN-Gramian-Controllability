@@ -1,0 +1,23 @@
+adam 0 loss 8.384e+02 1s
+adam 5000 loss 1.806e-01 65s
+adam 10000 loss 5.363e-02 129s
+adam 15000 loss 7.662e-03 189s
+adam 19999 loss 3.748e-03 247s
+lbfgs 0 loss 3.591e-03 2s
+lbfgs 1000 loss 1.800e-03 53s
+lbfgs 2000 loss 1.140e-03 103s
+lbfgs 3000 loss 7.340e-04 153s
+lbfgs 3999 loss 4.988e-04 200s
+{'t_adam': 246.83123469352722, 't_lbfgs': 200.30131554603577}
+   0 lam_ref  0.000e+00 lam_hat  6.015e+00 err  2.62e+02 beta  1.17e+03 (half  1.17e+03) relerr 4.6e-03 undecided
+   1 lam_ref  2.447e+00 lam_hat  1.434e+01 err  2.18e+02 beta  9.50e+02 (half  9.50e+02) relerr 3.8e-03 undecided
+   2 lam_ref  9.788e+00 lam_hat  2.639e+01 err  1.78e+02 beta  7.63e+02 (half  7.63e+02) relerr 3.1e-03 undecided
+   5 lam_ref  6.111e+01 lam_hat  8.579e+01 err  8.05e+01 beta  4.40e+02 (half  4.40e+02) relerr 1.4e-03 undecided
+  10 lam_ref  2.435e+02 lam_hat  2.658e+02 err  6.16e+01 beta  4.12e+02 (half  4.12e+02) relerr 1.1e-03 undecided
+  15 lam_ref  5.439e+02 lam_hat  5.530e+02 err  8.99e+01 beta  4.43e+02 (half  4.43e+02) relerr 1.6e-03 controllable
+  20 lam_ref  9.568e+02 lam_hat  9.519e+02 err  9.08e+01 beta  3.99e+02 (half  3.99e+02) relerr 1.7e-03 controllable
+  30 lam_ref  2.079e+03 lam_hat  2.067e+03 err  6.39e+01 beta  3.52e+02 (half  3.52e+02) relerr 1.3e-03 controllable
+  45 lam_ref  3.632e+03 lam_hat  3.622e+03 err  8.81e+01 beta  3.77e+02 (half  3.77e+02) relerr 2.0e-03 controllable
+  60 lam_ref  4.116e+03 lam_hat  4.118e+03 err  5.17e+01 beta  3.53e+02 (half  3.53e+02) relerr 1.3e-03 controllable
+  75 lam_ref  4.354e+03 lam_hat  4.359e+03 err  1.64e+02 beta  4.97e+02 (half  4.97e+02) relerr 4.7e-03 controllable
+  90 lam_ref  4.425e+03 lam_hat  4.406e+03 err  4.87e+02 beta  1.43e+03 (half  1.43e+03) relerr 1.4e-02 controllable

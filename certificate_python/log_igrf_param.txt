@@ -1,0 +1,26 @@
+0 [ 229.6700733   383.89931064 3495.5576156 ] 57415.05704104733
+2 [ 151.44231008  282.34957578 3465.16254967] 57761.631125192034
+5 [  79.97242174  190.24059796 3433.20195769] 58098.52825746236
+10 [  90.30967945  192.11450614 3417.5194391 ] 58145.36068891028
+15 [ 275.92916215  365.61412335 3448.24127127] 57564.109160857864
+20 [ 634.12609352  686.84902737 3522.54282561] 56444.582317834516
+30 [1669.58695848 1766.95851633 3810.51223818] 53185.22200634631
+adam 0 loss 8.454e+02 1s
+adam 5000 loss 1.868e-01 60s
+adam 10000 loss 3.713e-02 116s
+adam 15000 loss 1.294e-02 170s
+adam 19999 loss 8.125e-03 220s
+lbfgs 0 loss 8.166e-03 3s
+lbfgs 1000 loss 6.835e-03 44s
+lbfgs 2000 loss 6.218e-03 84s
+lbfgs 3000 loss 5.958e-03 122s
+lbfgs 3999 loss 5.801e-03 162s
+{'t_adam': 219.5476987361908, 't_lbfgs': 162.20889568328857}
+  0.0 lam_ref  2.297e+02 lam_hat  1.938e+02 err  1.41e+02 beta  9.03e+02 (half  9.03e+02) relerr 2.5e-03 undecided
+  2.0 lam_ref  1.514e+02 lam_hat  1.450e+02 err  6.89e+01 beta  4.07e+02 (half  4.07e+02) relerr 1.2e-03 undecided
+  5.0 lam_ref  7.997e+01 lam_hat  7.677e+01 err  5.59e+01 beta  3.24e+02 (half  3.24e+02) relerr 9.6e-04 undecided
+ 10.0 lam_ref  9.031e+01 lam_hat  9.384e+00 err  9.65e+01 beta  3.90e+02 (half  3.90e+02) relerr 1.7e-03 undecided
+ 15.0 lam_ref  2.759e+02 lam_hat  9.786e-02 err  2.95e+02 beta  8.88e+02 (half  8.88e+02) relerr 5.1e-03 undecided
+ 20.0 lam_ref  6.341e+02 lam_hat  1.771e+00 err  6.58e+02 beta  1.92e+03 (half  1.92e+03) relerr 1.2e-02 undecided
+ 25.0 lam_ref  1.122e+03 lam_hat  4.156e+00 err  1.17e+03 beta  3.36e+03 (half  3.36e+03) relerr 2.1e-02 undecided
+ 30.0 lam_ref  1.670e+03 lam_hat  1.009e+01 err  1.81e+03 beta  5.15e+03 (half  5.15e+03) relerr 3.4e-02 undecided

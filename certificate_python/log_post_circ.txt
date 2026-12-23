@@ -1,0 +1,22 @@
+circ t_query 0.01372838020324707 t_ref 0.2316291332244873
+     0.000 lr 0.000e+00 lh 3.857e-04 err 5.39e-03 beta 1.57e-02 undecided rank 3
+     0.050 lr 9.235e-04 lh 1.405e-03 err 4.95e-04 beta 3.43e-03 weak rank 3
+     0.100 lr 2.853e-03 lh 2.930e-03 err 1.27e-03 beta 4.22e-03 undecided rank 3
+     0.150 lr 5.086e-03 lh 4.810e-03 err 6.04e-04 beta 2.88e-03 controllable rank 3
+     0.200 lr 7.315e-03 lh 6.887e-03 err 4.93e-04 beta 2.39e-03 controllable rank 3
+     0.250 lr 9.414e-03 lh 9.019e-03 err 5.92e-04 beta 2.89e-03 controllable rank 3
+     0.300 lr 1.134e-02 lh 1.109e-02 err 6.28e-04 beta 2.90e-03 controllable rank 3
+     0.350 lr 1.308e-02 lh 1.301e-02 err 4.21e-04 beta 2.40e-03 controllable rank 3
+     0.400 lr 1.465e-02 lh 1.474e-02 err 2.38e-04 beta 1.95e-03 controllable rank 3
+     0.450 lr 1.605e-02 lh 1.625e-02 err 2.30e-04 beta 1.83e-03 controllable rank 3
+     0.500 lr 1.731e-02 lh 1.754e-02 err 2.97e-04 beta 2.05e-03 controllable rank 3
+     0.550 lr 1.845e-02 lh 1.864e-02 err 3.29e-04 beta 2.17e-03 controllable rank 3
+     0.600 lr 1.947e-02 lh 1.958e-02 err 2.55e-04 beta 2.06e-03 controllable rank 3
+     0.650 lr 2.039e-02 lh 2.040e-02 err 1.15e-04 beta 1.83e-03 controllable rank 3
+     0.700 lr 2.123e-02 lh 2.114e-02 err 1.27e-04 beta 1.64e-03 controllable rank 3
+     0.750 lr 2.199e-02 lh 2.184e-02 err 1.75e-04 beta 1.68e-03 controllable rank 3
+     0.800 lr 2.268e-02 lh 2.251e-02 err 2.31e-04 beta 2.01e-03 controllable rank 3
+     0.850 lr 2.331e-02 lh 2.318e-02 err 1.91e-04 beta 2.18e-03 controllable rank 3
+     0.900 lr 2.388e-02 lh 2.386e-02 err 5.98e-05 beta 2.10e-03 controllable rank 3
+     0.950 lr 2.441e-02 lh 2.455e-02 err 1.91e-04 beta 2.56e-03 controllable rank 3
+     1.000 lr 2.490e-02 lh 2.523e-02 err 4.92e-04 beta 5.30e-03 controllable rank 3

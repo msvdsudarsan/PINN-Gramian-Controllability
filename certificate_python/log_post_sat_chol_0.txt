@@ -1,0 +1,11 @@
+sat_chol_0 t_query 0.020944714546203613 t_ref 0.237532377243042
+     0.000 lr 0.000e+00 lh 4.236e+01 err 7.73e+02 beta 3.90e+03 undecided rank 6
+     5.000 lr 6.111e+01 lh 1.204e+02 err 2.46e+02 beta 1.16e+03 undecided rank 6
+    10.000 lr 2.435e+02 lh 2.840e+02 err 2.38e+02 beta 9.55e+02 undecided rank 6
+    15.000 lr 5.439e+02 lh 5.653e+02 err 2.90e+02 beta 1.07e+03 undecided rank 6
+    20.000 lr 9.568e+02 lh 9.730e+02 err 2.48e+02 beta 8.74e+02 controllable rank 6
+    30.000 lr 2.079e+03 lh 2.099e+03 err 1.34e+02 beta 6.90e+02 controllable rank 6
+    45.000 lr 3.632e+03 lh 3.617e+03 err 6.53e+01 beta 7.13e+02 controllable rank 6
+    60.000 lr 4.116e+03 lh 4.130e+03 err 9.86e+01 beta 6.37e+02 controllable rank 6
+    75.000 lr 4.354e+03 lh 4.377e+03 err 2.63e+02 beta 8.64e+02 controllable rank 6
+    90.000 lr 4.425e+03 lh 4.435e+03 err 5.84e+02 beta 2.50e+03 controllable rank 6
