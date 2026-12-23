@@ -1,0 +1,2 @@
+igrf_5 t_query 0.01266336441040039 t_ref 0.5199980735778809
+     5.000 lr 7.997e+01 lh 7.669e+01 err 3.67e+00 beta 5.03e+01 controllable rank 6
